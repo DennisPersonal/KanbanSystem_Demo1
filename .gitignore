@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.vite/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+instance/
+
+# Logs
+*.log
+logs/
+
+# Test/temp files
+test_*.py
+verify_*.py
+check_*.py
+simple_*.py
+debug_*.py
+fix_*.py
+start_*.py
+*.html
+# Keep essential
+!init_db.py
+!check_database.py
+
+# Environment
+.env.local
+.env.production
